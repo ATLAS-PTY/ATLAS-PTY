@@ -1,6 +1,6 @@
 <img src="banner-kali-linux-cyberprofile-4k-v4.png" alt="Kali Linux banner" width="100%"/>
 
-# Hola, soy José Castillo 👋
+# Hola, soy ATLAS 👋
 
 Especialista en **ciberseguridad ofensiva** y **bug bounty hunter** 🇵🇦 — Panamá
 
