@@ -1,4 +1,4 @@
-# Política de seguridad — ATLAS-PTY
+# Política de seguridad — ATLAS-LAB
 
 ## Reportar una vulnerabilidad
 
