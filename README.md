@@ -1,6 +1,6 @@
 <img src="banner-kali-linux-cyberprofile-4k-v4.png" alt="Kali Linux banner" width="100%"/>
 
-# Hola, soy ATLAS 👋
+# Hola, soy ATLAS-LAB 👋
 
 Especialista en **ciberseguridad ofensiva** y **bug bounty hunter** 🇵🇦 — Panamá
 
@@ -62,7 +62,7 @@ Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
 - 🎵 TikTok: [@josecastillo.pty](https://www.tiktok.com/@josecastillo.pty)
 - X: [@JoseCastillo_pty](https://x.com/JoseCastillo_pty)
 - ▶️ YouTube: [@JoseCastillo_pty](https://www.youtube.com/@JoseCastillo_pty)
-- 🐙 GitHub: [ATLAS-PTY](https://github.com/ATLAS-PTY)
+- 🐙 GitHub: [ATLAS-LAB](https://github.com/ATLAS-PTY)
 - 🎯 HackerOne: [josecastillo-pty](https://hackerone.com/josecastillo-pty)
 - ☕ Buy Me a Coffee: [buymeacoffee.com/josecastillo](https://buymeacoffee.com/josecastillo)
 
@@ -81,6 +81,6 @@ Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
 
 ## 🐍 Contribuciones
 
-![Contribuciones de ATLAS-PTY](https://raw.githubusercontent.com/ATLAS-PTY/ATLAS-PTY/output/github-snake.svg)
+![Contribuciones de ATLAS-LAB](https://raw.githubusercontent.com/ATLAS-PTY/ATLAS-PTY/output/github-snake.svg)
 
 La serpiente se genera cada día con GitHub Actions ([.github/workflows/snake.yml](https://github.com/ATLAS-PTY/ATLAS-PTY/blob/main/.github/workflows/snake.yml), gratis, con Platane/snk).
